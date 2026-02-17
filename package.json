@@ -1,0 +1,19 @@
+{
+  "name": "inm320-assign3-css-precompiler-brandont",
+  "version": "1.0.0",
+  "scripts": {
+    "firstP": "lite-server --baseDir=\"public\"",
+    "secondP": "sass --watch src/scss:public/assets/css",
+    "start": "concurrently \"npm run firstP\" \"npm run secondP\""
+  },
+  "author": "Brandon Truong",
+  "license": "private",
+  "private": true,
+  "description": "",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "lite-server": "^2.6.1",
+    "sass": "^1.97.3"
+  }
+}
